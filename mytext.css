@@ -1,0 +1,59 @@
+div{
+	color: blue;
+} 
+
+#satauri {
+	font-family: impact,calibri;
+	font-size: 40px;
+	color: brown;
+    text-align: center;
+    letter-spacing: 10px;
+}
+
+#addSatauri {
+	color:  darkgoldenrod;
+	letter-spacing: 10px;
+}
+.subtitle {
+	color: blanchedalmond;
+	text-align: center;
+	font-size: 30px;
+}
+.logo{
+	font-size: 50px;
+	text-align: center;
+	color: black;
+}
+.statia {
+	background-color: black;
+	text-align: justify;
+	color: rebeccapurple;
+	font-size: 25px;
+	width: 60%;
+	padding: 30px;
+
+}
+.title {
+	font-size: 30px;
+	color: darkgreen;
+}
+.statiisSatauri {
+	font-family: "AcadNusx",Calibri;
+
+	text-align: center;
+	color: blueviolet;
+	font-size: 30px;
+	letter-spacing: 5px;
+}
+.simbolo {
+	font-size: 50px;
+}
+.symbol {
+	font-size: 60px;
+}
+.simbolo2 {
+	font-size: 70px;
+}
+.simbolo4 {
+	font-size: 70px;
+}
